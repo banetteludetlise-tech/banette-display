@@ -1,35 +1,7 @@
 {
   "port": "SAINT-MALO",
-  "fetchedAt": "2026-12-11T07:36:30.533Z",
+  "fetchedAt": "2026-12-12T02:26:47.642Z",
   "events": [
-    {
-      "date": "2026-12-11",
-      "time": "02:37",
-      "type": "low",
-      "height": 2.78,
-      "coefficient": null
-    },
-    {
-      "date": "2026-12-11",
-      "time": "08:06",
-      "type": "high",
-      "height": 11.28,
-      "coefficient": 72
-    },
-    {
-      "date": "2026-12-11",
-      "time": "14:58",
-      "type": "low",
-      "height": 2.63,
-      "coefficient": null
-    },
-    {
-      "date": "2026-12-11",
-      "time": "20:27",
-      "type": "high",
-      "height": 10.93,
-      "coefficient": 71
-    },
     {
       "date": "2026-12-12",
       "time": "03:10",
@@ -189,6 +161,34 @@
       "time": "18:50",
       "type": "low",
       "height": 4.14,
+      "coefficient": null
+    },
+    {
+      "date": "2026-12-18",
+      "time": "00:33",
+      "type": "high",
+      "height": 9.26,
+      "coefficient": 44
+    },
+    {
+      "date": "2026-12-18",
+      "time": "07:14",
+      "type": "low",
+      "height": 4.47,
+      "coefficient": null
+    },
+    {
+      "date": "2026-12-18",
+      "time": "13:03",
+      "type": "high",
+      "height": 9.34,
+      "coefficient": 44
+    },
+    {
+      "date": "2026-12-18",
+      "time": "19:52",
+      "type": "low",
+      "height": 4.21,
       "coefficient": null
     }
   ]
