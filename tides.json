@@ -1,35 +1,7 @@
 {
   "port": "SAINT-MALO",
-  "fetchedAt": "2027-01-01T21:41:12.980Z",
+  "fetchedAt": "2027-01-02T10:19:31.659Z",
   "events": [
-    {
-      "date": "2027-01-01",
-      "time": "00:55",
-      "type": "high",
-      "height": 9.66,
-      "coefficient": 51
-    },
-    {
-      "date": "2027-01-01",
-      "time": "07:44",
-      "type": "low",
-      "height": 4.24,
-      "coefficient": null
-    },
-    {
-      "date": "2027-01-01",
-      "time": "13:19",
-      "type": "high",
-      "height": 9.56,
-      "coefficient": 47
-    },
-    {
-      "date": "2027-01-01",
-      "time": "20:15",
-      "type": "low",
-      "height": 4.37,
-      "coefficient": null
-    },
     {
       "date": "2027-01-02",
       "time": "02:02",
@@ -190,6 +162,34 @@
       "type": "high",
       "height": 10.77,
       "coefficient": 70
+    },
+    {
+      "date": "2027-01-08",
+      "time": "01:53",
+      "type": "low",
+      "height": 3.03,
+      "coefficient": null
+    },
+    {
+      "date": "2027-01-08",
+      "time": "07:23",
+      "type": "high",
+      "height": 11.21,
+      "coefficient": 72
+    },
+    {
+      "date": "2027-01-08",
+      "time": "14:15",
+      "type": "low",
+      "height": 2.74,
+      "coefficient": null
+    },
+    {
+      "date": "2027-01-08",
+      "time": "19:45",
+      "type": "high",
+      "height": 11,
+      "coefficient": 74
     }
   ]
 }
